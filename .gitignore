@@ -2,7 +2,17 @@
 __pycache__/
 *.pyc
 *.npz
+*.meta.json
 .vscode/
 *.jpg
 *.png
 !docs/*.png
+
+# Artefatos criados por redirecionamento do shell, por exemplo ao rodar
+# "pip install mtcnn>=0.1.1" sem aspas (o ">" vira redirecionamento).
+=*
+
+# Resultados gerados, caches locais de modelos e arquivos de teste
+q2_face_recognition/resultados/
+q2_face_recognition/.cache/
+.dsh-tmp/

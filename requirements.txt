@@ -1,10 +1,22 @@
-tensorflow>=2.15.0
-tensorflow-hub>=0.16.0
-opencv-python>=4.9.0
-numpy>=1.26.0
-scikit-learn>=1.4.0
-matplotlib>=3.8.0
-seaborn>=0.13.0
-mtcnn>=0.1.1
-keras-facenet>=0.3.2
-setuptools<81
+# Dependências diretas do projeto (versões testadas: Python 3.12, Linux x86_64).
+#
+# Para o conjunto completo (dependências transitivas) e reproduzível, use:
+#   pip install -r requirements.lock.txt
+#
+# IMPORTANTE ao instalar pelo shell: use aspas nos requisitos que têm ">=".
+#   pip install "mtcnn>=0.1.1"     # correto
+#   pip install mtcnn>=0.1.1       # ERRADO: o shell cria um arquivo "=0.1.1"
+#
+# seaborn/pandas foram removidos: não são importados pelo código (apenas
+# matplotlib é usado nos gráficos), reduzindo a superfície de dependências.
+
+tensorflow==2.22.0
+tensorflow-hub==0.16.1
+opencv-python==5.1.0.95
+numpy==2.5.5
+scikit-learn==1.9.1
+matplotlib==3.11.2
+mtcnn==1.0.0
+keras-facenet==0.3.2
+# tfhub usa pkg_resources; setuptools >= 81 removeu o módulo.
+setuptools==80.10.2
