@@ -19,4 +19,4 @@ matplotlib==3.11.2
 mtcnn==1.0.0
 keras-facenet==0.3.2
 # tfhub usa pkg_resources; setuptools >= 81 removeu o módulo.
-setuptools==80.10.2
+setuptools==84.1.0
